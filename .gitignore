@@ -1,0 +1,13 @@
+data/
+sample/
+zips/
+overlays/
+renders/
+.venv/
+__pycache__/
+*.log
+*.zip
+*.jpg
+*.png
+*.tif
+.DS_Store

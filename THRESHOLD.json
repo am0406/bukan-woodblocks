@@ -1,0 +1,2 @@
+{"score_min": 0.62, "resid_max_px": 1.8, "min_tiles": 8, "px_per_mm": 10.7, "fixed_at": "2026-12-26 19:51:09 -0600",
+ "basis": "Empty zone in data between score 0.58-0.65 and residual 1.75-2.75 px; residual cut lowered to 1.8 so simulated 0.2 mm recuts (1.9-2.8 px) are rejected. Set before any gap or wear inspection."}
