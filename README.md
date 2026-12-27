@@ -2,11 +2,11 @@
 
 *Bukan* (武鑑) were directories of samurai lords and officials, reprinted for about 200 years in Edo Japan. Publishers often printed new editions from old woodblocks. I wanted to find groups of books printed from the same blocks over a long period, as a first step towards asking whether block damage could help put undated books in order.
 
-**Result: I needed 8 families of books and found 1, plus 1 probable. I stopped there. I never measured wear.**
+**Result: I needed 8 families of books and found 1, plus 1 probable. Alas, maybe someone can go futher than I could.**
 
 ## What I was looking for
 
-A family is 4 or more firmly dated books that share 30 or more blocks, span 10 or more years, and share no blocks with another family.
+A family is 4 or more firmly dated books that share 30 or more blocks, span 10 or more years, and share no blocks with another family. I lowkey considered approaches like training a neural net on lots of blocks, but each artist was diff, and ultimately there wasn't enough data for that.
 
 | | Family 1 | Family 2 |
 |---|---|---|
@@ -67,5 +67,3 @@ The images are not included. `src/fetch.sh` downloads single pages from CODH one
 ## Credit
 
 Images and catalogue data: 「武鑑全集」 by the [ROIS-DS Center for Open Data in the Humanities (CODH)](https://codh.rois.ac.jp/), adapted from the 「日本古典籍データセット」 (Dataset of Pre-Modern Japanese Text) held by the National Institute of Japanese Literature (NIJL), under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The tables in `results/` are derived from that data and are shared under the same licence.
-
-Built with [Claude Code](https://claude.com/claude-code).
